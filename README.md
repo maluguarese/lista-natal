@@ -1,5 +1,7 @@
 # Lista de Natal
 
-Lista de compras de Natal compartilhada. Qualquer pessoa com o link pode marcar, editar e adicionar itens.
+Lista de compras de Natal em HTML, CSS e JS puro, sem banco de dados e sem serviço externo.
 
-As alterações ficam salvas no jsonblob.com (gratuito, sem conta).
+- A lista base fica em `script.js` (constante `SEED`).
+- O que cada pessoa marca, edita ou adiciona fica salvo no navegador dela.
+- Para mudar a lista de todo mundo: edite `SEED` e aumente `VERSAO`. Quem já marcou itens não perde as marcações.

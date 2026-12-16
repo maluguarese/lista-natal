@@ -24,7 +24,7 @@
 </svg>
 <div class="hero">
 <h1>Lista final de compras – Natal</h1>
-<p class="sub">Marque o que já foi comprado e anote quem leva cada item. Todo mundo com o link vê as mudanças.</p>
+<p class="sub">Marque o que já foi comprado e anote quem leva cada item.</p>
 <div class="tot"><span id="tot">Carregando…</span><div class="track"><i id="totbar"></i></div></div>
 </div>
 </header>
@@ -37,18 +37,12 @@
 <p id="st" role="status"></p>
 </div></nav>
 
-<section id="share" class="share" hidden>
-<div>
-<p id="shareText"></p>
-<div class="shareRow"><input id="shareLink" readonly aria-label="Link da lista"><button id="shareBtn" class="tb2">Criar lista compartilhada</button></div>
-</div>
-</section>
 <main id="list">
 <section class="card" data-s="alim"><div class="ch"><span class="ic food"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l4-6 4 6"/><path d="M9 14v3M12 14v3M15 14v3"/></svg></span><div><h2>Alimentos e ingredientes</h2></div><span class="cnt"></span></div><div class="pb"><i></i></div><ul aria-live="polite"><li class="none">Carregando…</li></ul><form class="add"><input name="n" placeholder="Adicionar item" aria-label="Adicionar item em Alimentos e ingredientes" autocomplete="off"><button>Adicionar</button></form></section>
 <section class="card" data-s="sobr"><div class="ch"><span class="ic sweet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16v-7H4z"/><path d="M4 16.5c2 1 4 1 6 0s4-1 6 0 3 1 4 0"/><path d="M12 13V9"/><path d="M12 6.5c-1-1 0-3 0-3s1 2 0 3z"/></svg></span><div><h2>Sobremesas de Natal</h2><p class="desc">Bombom de morango e pavê de limão com mirtilo</p></div><span class="cnt"></span></div><div class="pb"><i></i></div><ul aria-live="polite"><li class="none">Carregando…</li></ul><form class="add"><input name="n" placeholder="Adicionar item" aria-label="Adicionar item em Sobremesas de Natal" autocomplete="off"><button>Adicionar</button></form></section>
 <section class="card" data-s="bebi"><div class="ch"><span class="ic drink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10l-1 8a4 4 0 0 1-8 0z"/><path d="M12 15v6M8 21h8M8 7h8"/></svg></span><div><h2>Bebidas</h2></div><span class="cnt"></span></div><div class="pb"><i></i></div><ul aria-live="polite"><li class="none">Carregando…</li></ul><form class="add"><input name="n" placeholder="Adicionar item" aria-label="Adicionar item em Bebidas" autocomplete="off"><button>Adicionar</button></form></section>
 </main>
-<footer><p>Toque no círculo para marcar como comprado. Toque no nome para editar quantidade, quem leva ou excluir. Qualquer pessoa com o link pode marcar, editar e adicionar itens. A lista se atualiza sozinha a cada poucos segundos.</p></footer>
+<footer><p>Toque no círculo para marcar como comprado e no nome para editar quantidade, quem leva ou excluir. O que você marca fica salvo neste aparelho. Use "Copiar o que falta" para mandar a lista no WhatsApp.</p></footer>
 
 <script src="script.js"></script>
 </body>
